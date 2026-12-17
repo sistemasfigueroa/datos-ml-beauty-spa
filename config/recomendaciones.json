@@ -1,0 +1,18 @@
+{
+  "Tratamientos faciales": {
+    "antes": "No uses ácidos ni retinol 3 días antes\nNo tomes sol 48 horas antes\nAvisanos si estás embarazada, tomás medicación o tenés alguna condición en la piel",
+    "despues": "Usá protector solar todos los días\nNo te maquilles por 12 horas\nEvitá el sol directo por 48 horas"
+  },
+  "Uñas": {
+    "antes": "Si tenés semi o gel hecho en otro lugar, avisanos así reservamos más tiempo\nNo te cortes las cutículas en casa los días previos",
+    "despues": "Usá guantes para limpiar o lavar platos\nNo uses las uñas para abrir cosas\nHidratá las cutículas todos los días"
+  },
+  "Cejas y pestañas": {
+    "antes": "Vení sin maquillaje en los ojos\nSi usás lentes de contacto, traé el estuche\nAvisanos si tenés alergias o irritación en los ojos",
+    "despues": "No mojes la zona por 24 horas\nEvitá cremas y productos con aceite\nNo te frotes los ojos"
+  },
+  "Masajes": {
+    "antes": "Evitá comer pesado una hora antes\nAvisanos si estás embarazada o tenés una lesión o problema de salud",
+    "despues": "Tomá agua\nEvitá el ejercicio intenso ese día"
+  }
+}

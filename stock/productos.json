@@ -1,0 +1,46 @@
+[
+  {
+    "id": "mlprod01",
+    "nombre": "Sérum hidratante",
+    "categoria": "Cuidado facial",
+    "precio": 24000,
+    "minimo": 2,
+    "enWeb": true,
+    "descripcion": "Producto de ejemplo",
+    "foto": "mlprodserum",
+    "stock": 6
+  },
+  {
+    "id": "mlprod02",
+    "nombre": "Aceite para cutículas",
+    "categoria": "Uñas",
+    "precio": 9500,
+    "minimo": 2,
+    "enWeb": true,
+    "descripcion": "Producto de ejemplo",
+    "foto": "mlprodaceite",
+    "stock": 8
+  },
+  {
+    "id": "mlprod03",
+    "nombre": "Crema de manos",
+    "categoria": "Cuidado corporal",
+    "precio": 12000,
+    "minimo": 2,
+    "enWeb": true,
+    "descripcion": "Producto de ejemplo",
+    "foto": "mlprodcrema",
+    "stock": 5
+  },
+  {
+    "id": "mlprod04",
+    "nombre": "Vela aromática",
+    "categoria": "Otros",
+    "precio": 15000,
+    "minimo": 2,
+    "enWeb": true,
+    "descripcion": "Producto de ejemplo",
+    "foto": "mlprodvela",
+    "stock": 4
+  }
+]

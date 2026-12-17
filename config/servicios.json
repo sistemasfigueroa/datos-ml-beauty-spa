@@ -1,0 +1,135 @@
+[
+  {
+    "id": "ml00",
+    "nombre": "Limpieza facial profunda",
+    "precio": 35000,
+    "descripcion": "Extracción, máscara e hidratación",
+    "categoria": "Tratamientos faciales"
+  },
+  {
+    "id": "ml01",
+    "nombre": "Hidratación facial",
+    "precio": 30000,
+    "descripcion": "Para piel seca o apagada",
+    "categoria": "Tratamientos faciales"
+  },
+  {
+    "id": "ml02",
+    "nombre": "Dermaplaning",
+    "precio": 32000,
+    "descripcion": "Exfoliación suave y piel luminosa",
+    "categoria": "Tratamientos faciales"
+  },
+  {
+    "id": "ml03",
+    "nombre": "Facial express",
+    "precio": 22000,
+    "descripcion": "Limpieza rápida de mantenimiento",
+    "categoria": "Tratamientos faciales"
+  },
+  {
+    "id": "ml04",
+    "nombre": "Manicura con esmaltado semipermanente",
+    "precio": 18000,
+    "descripcion": "",
+    "categoria": "Uñas"
+  },
+  {
+    "id": "ml05",
+    "nombre": "Kapping gel",
+    "precio": 23000,
+    "descripcion": "Refuerzo sobre tu uña natural",
+    "categoria": "Uñas"
+  },
+  {
+    "id": "ml06",
+    "nombre": "Soft gel",
+    "precio": 28000,
+    "descripcion": "Extensión liviana",
+    "categoria": "Uñas"
+  },
+  {
+    "id": "ml07",
+    "nombre": "Pedicura con semipermanente",
+    "precio": 24000,
+    "descripcion": "",
+    "categoria": "Uñas"
+  },
+  {
+    "id": "ml08",
+    "nombre": "Retiro de semi o gel",
+    "precio": 8000,
+    "descripcion": "",
+    "categoria": "Uñas"
+  },
+  {
+    "id": "ml09",
+    "nombre": "Diseño y perfilado de cejas",
+    "precio": 12000,
+    "descripcion": "",
+    "categoria": "Cejas y pestañas"
+  },
+  {
+    "id": "ml10",
+    "nombre": "Laminado de cejas",
+    "precio": 20000,
+    "descripcion": "",
+    "categoria": "Cejas y pestañas"
+  },
+  {
+    "id": "ml11",
+    "nombre": "Lifting de pestañas",
+    "precio": 24000,
+    "descripcion": "Curva natural, sin extensiones",
+    "categoria": "Cejas y pestañas"
+  },
+  {
+    "id": "ml12",
+    "nombre": "Extensiones pelo a pelo",
+    "precio": 35000,
+    "descripcion": "Efecto natural",
+    "categoria": "Cejas y pestañas"
+  },
+  {
+    "id": "ml13",
+    "nombre": "Masaje relajante",
+    "precio": 30000,
+    "descripcion": "Cuerpo completo",
+    "categoria": "Masajes"
+  },
+  {
+    "id": "ml14",
+    "nombre": "Masaje descontracturante",
+    "precio": 34000,
+    "descripcion": "Espalda, cuello y hombros",
+    "categoria": "Masajes"
+  },
+  {
+    "id": "ml15",
+    "nombre": "Piedras calientes",
+    "precio": 38000,
+    "descripcion": "",
+    "categoria": "Masajes"
+  },
+  {
+    "id": "ml16",
+    "nombre": "Manos + pies semipermanente",
+    "precio": 38000,
+    "descripcion": "",
+    "categoria": "Combos"
+  },
+  {
+    "id": "ml17",
+    "nombre": "Limpieza facial + cejas",
+    "precio": 43000,
+    "descripcion": "",
+    "categoria": "Combos"
+  },
+  {
+    "id": "ml18",
+    "nombre": "Pausa spa: masaje + facial express",
+    "precio": 48000,
+    "descripcion": "",
+    "categoria": "Combos"
+  }
+]

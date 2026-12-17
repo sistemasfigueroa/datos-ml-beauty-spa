@@ -1,0 +1,19 @@
+{
+  "nombre": "ML Beauty Spa",
+  "frase": "Faciales, uñas, pestañas y masajes en pleno centro de Salta.",
+  "whatsapp": "5493878404184",
+  "instagram": "",
+  "tiktok": "",
+  "facebook": "",
+  "direccion": "20 de Febrero 773",
+  "ciudad": "Salta",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Estetica+ML+Beauty+Spa+Salta&query_place_id=ChIJP53aURLDG5QRSKM1G9SojVs",
+  "pie": "Reservá tu turno y tomate un rato para vos.",
+  "musica": {
+    "activa": false,
+    "id": null,
+    "nombre": "",
+    "volumen": 0.4
+  },
+  "logo": null
+}

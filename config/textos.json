@@ -1,0 +1,39 @@
+{
+  "bloques": {},
+  "orden": [
+    "galeria",
+    "servicios",
+    "productos",
+    "reservar"
+  ],
+  "extras": [],
+  "posiciones": {},
+  "objetos": [],
+  "galeria": {},
+  "decoracion": {},
+  "lista": {},
+  "servicios": {
+    "estilo": "filas",
+    "fotos": {
+      "ml00": "mlserv00",
+      "ml01": "mlserv01",
+      "ml02": "mlserv02",
+      "ml03": "mlserv03",
+      "ml04": "mlserv04",
+      "ml05": "mlserv05",
+      "ml06": "mlserv06",
+      "ml07": "mlserv07",
+      "ml08": "mlserv08",
+      "ml09": "mlserv09",
+      "ml10": "mlserv10",
+      "ml11": "mlserv11",
+      "ml12": "mlserv12",
+      "ml13": "mlserv13",
+      "ml14": "mlserv14",
+      "ml15": "mlserv15",
+      "ml16": "mlserv16",
+      "ml17": "mlserv17",
+      "ml18": "mlserv18"
+    }
+  }
+}
