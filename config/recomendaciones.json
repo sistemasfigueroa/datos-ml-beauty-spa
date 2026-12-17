@@ -14,5 +14,9 @@
   "Masajes": {
     "antes": "Evitá comer pesado una hora antes\nAvisanos si estás embarazada o tenés una lesión o problema de salud",
     "despues": "Tomá agua\nEvitá el ejercicio intenso ese día"
+  },
+  "Podología": {
+    "antes": "Vení con los pies limpios y sin esmalte\nAvisanos si tenés diabetes o problemas de circulación",
+    "despues": "Usá calzado cómodo ese día\nHidratá los pies todas las noches"
   }
 }

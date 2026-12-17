@@ -112,6 +112,20 @@
     "categoria": "Masajes"
   },
   {
+    "id": "ml19",
+    "nombre": "Podología completa",
+    "precio": 25000,
+    "descripcion": "Corte, limado y tratamiento de durezas",
+    "categoria": "Podología"
+  },
+  {
+    "id": "ml20",
+    "nombre": "Uña encarnada",
+    "precio": 0,
+    "descripcion": "Te decimos el precio después de verla",
+    "categoria": "Podología"
+  },
+  {
     "id": "ml16",
     "nombre": "Manos + pies semipermanente",
     "precio": 38000,

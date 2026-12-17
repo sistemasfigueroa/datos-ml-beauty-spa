@@ -33,25 +33,9 @@
       "ml15": "mlserv15",
       "ml16": "mlserv16",
       "ml17": "mlserv17",
-      "ml18": "mlserv18"
-    },
-    "diseno": {
-      "partes": {
-        "ml00": {
-          "texto": {
-            "celu": {
-              "x": 11,
-              "y": 9
-            }
-          },
-          "nombre": {
-            "celu": {
-              "x": 0,
-              "y": -8
-            }
-          }
-        }
-      }
+      "ml18": "mlserv18",
+      "ml19": "mlserv07",
+      "ml20": "mlserv08"
     }
   }
 }
