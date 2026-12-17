@@ -1,0 +1,25 @@
+{
+  "bloques": {
+    "titulo": {
+      "html": "ML Beauty Spa",
+      "alinear": ""
+    },
+    "mensaje": {
+      "html": "",
+      "alinear": ""
+    }
+  },
+  "orden": [],
+  "extras": [],
+  "posiciones": {},
+  "objetos": [],
+  "galeria": {
+    "estilo": "cuadricula"
+  },
+  "decoracion": {},
+  "lista": {},
+  "servicios": {
+    "estilo": "carta"
+  },
+  "fondo": {}
+}
