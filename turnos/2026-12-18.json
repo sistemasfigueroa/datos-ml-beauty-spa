@@ -1,0 +1,12 @@
+[
+  {
+    "hora": "11:00",
+    "nombre": "Mateo",
+    "telefono": "5493878404184",
+    "servicioId": "ml00",
+    "servicio": "Limpieza facial profunda",
+    "precio": 35000,
+    "estado": "reservado",
+    "creado": "2026-12-17T22:49:51.938Z"
+  }
+]
